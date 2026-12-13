@@ -130,14 +130,14 @@ Questions et problèmes : uniquement via les [issues GitHub](https://github.com/
 
 ## Licence
 
-MIT
+AGPL-3.0 ([LICENSE](LICENSE)). Les versions publiées avant le 12/12/2026 restent sous licence MIT.
 
 ## Nom du projet et forks
 
 Ce dépôt est la seule source officielle de **Carte Linky Solaire** (releases, HACS, support),
 maintenu par [Marlboro62](https://github.com/Marlboro62).
 
-La licence MIT autorise à copier, modifier et redistribuer le code. Si vous publiez une version modifiée :
+La licence AGPL-3.0 autorise à copier, modifier et redistribuer le code, à condition de rester sous AGPL-3.0, de publier le code source de la version modifiée (y compris pour un service accessible par le réseau) et de conserver les mentions de copyright. Si vous publiez une version modifiée :
 
 - gardez les mentions de copyright du fichier [`LICENSE`](https://github.com/Marlboro62/linky-solaire-card/blob/main/LICENSE) (© Marlboro62) ;
 - **donnez-lui un autre nom** et d'autres types de carte (`custom:linky-solaire-card` sont ceux de ce dépôt) :
